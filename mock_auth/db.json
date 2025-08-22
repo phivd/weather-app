@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "email": "test@test.com",
+      "password": "$2a$10$lwGeD.haEXO8mL6lekwYmuAEWCnU5VxGz9JZS/zswzRwG6fnazI8.",
+      "username": "phivd@mail.com",
+      "id": 1
+    },
+    {
+      "email": "phivd@mail.com",
+      "password": "$2a$10$QINyN6AUK9CKF2wZ7ZOJ.us0JC9U05HW/NURKKattiqF8B50eCqwu",
+      "username": "phivd@mail.com",
+      "id": 2
+    },
+    {
+      "email": "phivd@mail.comm",
+      "password": "$2a$10$MWGZdFwfR0tj5t3dGLKUzOQCsMK7Amux52s8NLByW8dKVWH1ZKCu.",
+      "username": "test",
+      "id": 3
+    },
+    {
+      "email": "phivd@mail.co",
+      "password": "$2a$10$xKDB0fdxQDmE/n.4Wn/IROLvg2Xu/BywramUxd9QAv6uQzvv1Sdcq",
+      "username": "phivd@mail.com",
+      "id": 4
+    }
+  ]
+}
